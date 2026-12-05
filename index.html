@@ -118,7 +118,7 @@ h3{font-size:clamp(34px,6vw,70px);font-weight:900;line-height:1.05;margin-bottom
 .plaque b{font-size:17px;line-height:1.35}.plaque p{font-size:13px;color:var(--muted)}.plaque .mono{display:flex;justify-content:space-between;gap:8px;color:var(--muted)}
 .st{color:hsl(150 55% 36%)}.st.in-progress{color:hsl(36 90% 42%)}.st.planned{color:var(--muted)}
 .slot{width:100%;height:100%;display:grid;place-content:center;gap:6px;text-align:center;padding:10px;border:1.5px dashed color-mix(in srgb,var(--accent) 60%,transparent);border-radius:8px;font:11px ui-monospace,monospace;color:var(--muted);overflow-wrap:anywhere}
-.skel{width:80%;height:70%;border-radius:6px;background:linear-gradient(100deg,var(--line) 30%,transparent 50%,var(--line) 70%) 0 0/300% 100%;animation:sk 1.2s linear infinite}@keyframes sk{to{background-position:-150% 0}}
+     .skel{width:80%;height:70%;border-radius:6px;background:linear-gradient(100deg,var(--line) 30%,transparent 50%,var(--line) 70%) 0 0/300% 100%;animation:sk 1.2s linear infinite}@keyframes sk{to{background-position:-150% 0}}
 .empty{grid-column:1/-1;text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
 #journey{position:relative;overflow-x:auto;padding:6px 0 20px}
 .jin{position:relative;display:flex;gap:56px;width:max-content;min-width:100%}
@@ -234,8 +234,8 @@ dev: false,
 first: "Leen",
 last: "Thaher",
 brand: "LT",
-heroPhoto: "images/me/hero.png",
-aboutPhoto: "images/me/about.jpg",
+heroPhoto: "me/hero.png",
+aboutPhoto: "me/about.jpg",
 roles: ["AI & Robotics", "Machine Learning", "QA Engineering"],
 headline: "My goal is not just to use technology, it's to shape it.",
 shortDesc: "AI & Robotics student at Al-Balqa Applied University, building intelligent systems with real impact in the Arab world and beyond.",
@@ -248,17 +248,17 @@ facts: [
 ],
 
 /* ───── 2) المهارات ───── */
-skills: ["Python", "C++ (Basic)", "Object-Oriented Programming", "Arduino", "Embedded Systems", "Sensors & Actuators", "Motor Control", "Robot Programming", "Machine Learning", "Deep Learning", "NLP & BERT", "Data Analysis", "Data Science", "Manual Testing", "API Testing", "Test Case Design", "Bug Reporting", "Mobile & Web Testing", "Team Leadership", "Content Creation", "Social Media Strategy", "Analytics & Performance"],
+     skills: ["Python", "C++ (Basic)", "Object-Oriented Programming", "Arduino", "Embedded Systems", "Sensors & Actuators", "Motor Control", "Robot Programming", "Machine Learning", "Deep Learning", "NLP & BERT", "Data Analysis", "Data Science", "Manual Testing", "API Testing", "Test Case Design", "Bug Reporting", "Mobile & Web Testing", "Team Leadership", "Content Creation", "Social Media Strategy", "Analytics & Performance"],
 
 /* ───── 3) الخبرات وشهاداتها ───── */
 experience: [
-  {"id": "exp-01", "period": "", "title": "Social Media Manager & Team Lead", "org": "The Zest Company", "summary": "Led a creative team and built the content direction for a social media company from the ground up.", "details": ["Team Leadership: led and managed a creative team independently, from hiring to performance management.", "Hiring & Recruitment: made strategic hiring decisions to build a strong content team.", "Content Creation: directed and produced engaging social media content across multiple platforms.", "Analytics & Performance: monitored key metrics and optimized strategies to grow reach and engagement.", "Social Media Strategy: developed the content direction for the company from the ground up."], "certificate": "images/experience/exp-01-cert.jpg", "photos": []},
-  {"id": "exp-02", "period": "2025", "title": "Software Testing Trainee | QA Trainee", "org": "Huma-volve", "summary": "Completed a 176-hour Software Testing Training Program.", "details": ["Manual Testing: designed and executed detailed test cases for web and mobile applications.", "Bug Reporting: documented and tracked bugs with structured, clear reports.", "API Testing: tested REST APIs using industry-standard tools.", "Mobile & Web Testing: end-to-end testing on mobile applications and web platforms."], "certificate": "images/experience/exp-02-cert.jpg", "photos": ["images/projects/p3-1.jpg", "images/projects/p3-2.jpg", "images/projects/p3-3.jpg"]},
-  {"id": "exp-03", "period": "2024", "title": "Robotics & Embedded Systems Trainee", "org": "Robotics Workshop: Design, Building & Programming", "summary": "Designed, built and programmed competitive autonomous robots.", "details": ["Sumo Robot Design: designed and built competitive autonomous robots using Arduino and C++.", "Embedded Systems: hands-on with sensors, actuators, hardware components and electronics assembly.", "Control & Logic: applied motor control, control logic and basic algorithms to robot programming.", "Teamwork: collaborative technical teamwork in a competitive workshop setting."], "certificate": "images/certificates/cert-02.jpg", "photos": ["images/projects/p4-1.jpg", "images/projects/p4-2.jpg", "images/projects/p4-3.jpg"]},
+  {"id": "exp-01", "period": "", "title": "Social Media Manager & Team Lead", "org": "The Zest Company", "summary": "Led a creative team and built the content direction for a social media company from the ground up.", "details": ["Team Leadership: led and managed a creative team independently, from hiring to performance management.", "Hiring & Recruitment: made strategic hiring decisions to build a strong content team.", "Content Creation: directed and produced engaging social media content across multiple platforms.", "Analytics & Performance: monitored key metrics and optimized strategies to grow reach and engagement.", "Social Media Strategy: developed the content direction for the company from the ground up."], "certificate": "experience/exp-01-cert.jpg", "photos": []},
+  {"id": "exp-02", "period": "2025", "title": "Software Testing Trainee | QA Trainee", "org": "Huma-volve", "summary": "Completed a 176-hour Software Testing Training Program.", "details": ["Manual Testing: designed and executed detailed test cases for web and mobile applications.", "Bug Reporting: documented and tracked bugs with structured, clear reports.", "API Testing: tested REST APIs using industry-standard tools.", "Mobile & Web Testing: end-to-end testing on mobile applications and web platforms."], "certificate": "experience/exp-02-cert.jpg", "photos": ["projects/p3-1.jpg", "projects/p3-2.jpg", "projects/p3-3.jpg"]},
+  {"id": "exp-03", "period": "2024", "title": "Robotics & Embedded Systems Trainee", "org": "Robotics Workshop: Design, Building & Programming", "summary": "Designed, built and programmed competitive autonomous robots.", "details": ["Sumo Robot Design: designed and built competitive autonomous robots using Arduino and C++.", "Embedded Systems: hands-on with sensors, actuators, hardware components and electronics assembly.", "Control & Logic: applied motor control, control logic and basic algorithms to robot programming.", "Teamwork: collaborative technical teamwork in a competitive workshop setting."], "certificate": "certificates/cert-02.jpg", "photos": ["projects/p4-1.jpg", "projects/p4-2.jpg", "projects/p4-3.jpg"]},
   {"id": "exp-04", "period": "", "title": "AI & Robotics Student", "org": "Al-Balqa Applied University", "summary": "Studying intelligent systems, machine learning foundations and autonomous robots.", "details": ["Core Programming: programming fundamentals, object-oriented programming and basic algorithms.", "Languages: Python and C++ (basics).", "AI & Robotics: studying intelligent systems, machine learning foundations and autonomous robots.", "Web Development: built projects using HTML and CSS."], "certificate": "", "photos": []}
 ],
 
-/* ───── 4) الشهادات الـ 14 (images/certificates/cert-01.jpg ... cert-14.jpg) ───── */
+/* ───── 4) الشهادات الـ 14 (certificates/cert-01.jpg ... cert-14.jpg) ───── */
 certificates: [
   {"id": "cert-01", "title": "100 Days of Code: The Complete Python Pro Bootcamp", "issuer": "Udemy · Dr. Angela Yu", "domain": "programming", "date": "2026-02", "status": "completed", "type": "program", "credentialId": "", "verificationUrl": "", "certificateUrl": "", "skills": ["Python"], "summary": "Completed 56.5 hours of hands-on Python training covering web development, automation, data science and real-world projects.", "learned": [], "concepts": [], "tools": [], "exercises": [], "projects": [], "builtOn": []},
   {"id": "cert-02", "title": "Robotics Workshop: Certificate of Achievement", "issuer": "UTOPIA", "domain": "robotics", "date": "", "status": "completed", "type": "certificate", "credentialId": "", "verificationUrl": "", "certificateUrl": "", "skills": ["Arduino", "C++", "Robotics"], "summary": "Completed the robotics workshop, designing, building and programming a competitive Sumo Robot with Arduino and C++.", "learned": [], "concepts": [], "tools": [], "exercises": [], "projects": [], "builtOn": []},
@@ -276,12 +276,12 @@ certificates: [
   {"id": "cert-14", "title": "Software Testing Training Program (176 hours)", "issuer": "Huma-volve", "domain": "programming", "date": "2025-12", "status": "completed", "type": "program", "credentialId": "", "verificationUrl": "", "certificateUrl": "", "skills": ["Manual Testing", "API Testing", "Bug Reporting"], "summary": "176-hour QA program covering manual testing, test case design, structured bug reporting, and API, web and mobile testing.", "learned": [], "concepts": [], "tools": [], "exercises": [], "projects": [], "builtOn": []}
 ],
 
-/* ───── 5) المشاريع (الفيديو: images/projects/p1-video.mp4) ───── */
+/* ───── 5) المشاريع (الفيديو: projects/p1-video.mp4) ───── */
 projects: [
-  {"title": "Obstacle Avoidance Car", "meta": "Embedded · Robotics", "c": "#ff7a59", "tags": ["Arduino Uno", "C++", "HC-SR04", "L298N", "DC Motors"], "link": "", "description": "An autonomous car that detects and avoids obstacles in real time. The Arduino Uno processes distance data from the HC-SR04 ultrasonic sensor and controls two DC motors through the L298N motor driver, steering the car away from obstacles automatically.", "images": ["images/projects/p1-1.jpg", "images/projects/p1-video.mp4"]},
-  {"title": "QA with BERT: NLP", "meta": "Deep Learning · NLP", "c": "#5fd0b0", "tags": ["Python", "BERT", "Transformers", "SQuAD", "HuggingFace"], "link": "https://huggingface.co/spaces/leenthaher/qa-bert", "description": "A Question Answering system built with BERT fine-tuned on SQuAD v1.1. The model reads a context paragraph and extracts the exact answer to a question. F1 score of about 83.7% and Exact Match of about 74.3% on the SQuAD validation set.", "images": ["images/projects/p2-1.png"]},
-  {"title": "QA Test Suite: Huma-volve", "meta": "Quality Assurance · 2025", "c": "#9a86e8", "tags": ["Manual Testing", "API Testing", "Bug Reports", "Mobile Testing"], "link": "", "description": "Test cases and bug reports from the 176-hour training program at Huma-volve, covering full manual testing cycles, API endpoint validation, and mobile and web testing.", "images": ["images/projects/p3-1.jpg", "images/projects/p3-2.jpg", "images/projects/p3-3.jpg"]},
-  {"title": "Sumo Robot", "meta": "Embedded · Robotics · 2024", "c": "#f2b84b", "tags": ["Arduino UNO", "C++", "Ultrasonic Sensor", "IR Sensor", "Motor Control"], "link": "", "description": "A fully autonomous competitive Sumo Robot built on Arduino UNO. Ultrasonic sensors detect the opponent and IR sensors detect the ring edge, while real-time motor control pushes the opponent out and keeps the robot inside the ring.", "images": ["images/projects/p4-1.jpg", "images/projects/p4-2.jpg", "images/projects/p4-3.jpg"]}
+  {"title": "Obstacle Avoidance Car", "meta": "Embedded · Robotics", "c": "#ff7a59", "tags": ["Arduino Uno", "C++", "HC-SR04", "L298N", "DC Motors"], "link": "", "description": "An autonomous car that detects and avoids obstacles in real time. The Arduino Uno processes distance data from the HC-SR04 ultrasonic sensor and controls two DC motors through the L298N motor driver, steering the car away from obstacles automatically.", "images": ["projects/p1-1.jpg", "projects/p1-video.mp4"]},
+  {"title": "QA with BERT: NLP", "meta": "Deep Learning · NLP", "c": "#5fd0b0", "tags": ["Python", "BERT", "Transformers", "SQuAD", "HuggingFace"], "link": "https://huggingface.co/spaces/leenthaher/qa-bert", "description": "A Question Answering system built with BERT fine-tuned on SQuAD v1.1. The model reads a context paragraph and extracts the exact answer to a question. F1 score of about 83.7% and Exact Match of about 74.3% on the SQuAD validation set.", "images": ["projects/p2-1.png"]},
+  {"title": "QA Test Suite: Huma-volve", "meta": "Quality Assurance · 2025", "c": "#9a86e8", "tags": ["Manual Testing", "API Testing", "Bug Reports", "Mobile Testing"], "link": "", "description": "Test cases and bug reports from the 176-hour training program at Huma-volve, covering full manual testing cycles, API endpoint validation, and mobile and web testing.", "images": ["projects/p3-1.jpg", "projects/p3-2.jpg", "projects/p3-3.jpg"]},
+  {"title": "Sumo Robot", "meta": "Embedded · Robotics · 2024", "c": "#f2b84b", "tags": ["Arduino UNO", "C++", "Ultrasonic Sensor", "IR Sensor", "Motor Control"], "link": "", "description": "A fully autonomous competitive Sumo Robot built on Arduino UNO. Ultrasonic sensors detect the opponent and IR sensors detect the ring edge, while real-time motor control pushes the opponent out and keeps the robot inside the ring.", "images": ["projects/p4-1.jpg", "projects/p4-2.jpg", "projects/p4-3.jpg"]}
 ],
 
 /* ───── 6) الهايلايت: [اسم الملف, العنوان, السنة, التصنيف, وصف قصير] ───── */
@@ -321,7 +321,7 @@ links: [
 <!-- ████████████████  نهاية منطقة التعديل  ████████████████ -->
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<filter id="dt" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues=".09 .25 1 .97"/><feFuncG type="table" tableValues=".08 .21 .28 .96"/><feFuncB type="table" tableValues=".07 .19 .16 .94"/></feComponentTransfer></filter>
+     <filter id="dt" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues=".09 .25 1 .97"/><feFuncG type="table" tableValues=".08 .21 .28 .96"/><feFuncB type="table" tableValues=".07 .19 .16 .94"/></feComponentTransfer></filter>
 <filter id="ol"><feMorphology in="SourceAlpha" operator="erode" radius="2" result="i"/><feComposite in="SourceGraphic" in2="i" operator="out"/></filter></svg>
 <div id="dot"></div><div id="ring"></div>
 <div id="splash" aria-hidden="true"><svg viewBox="0 0 1000 440"><text id="s1" x="500" y="240" font-size="230" text-anchor="middle"></text><text id="s2" x="500" y="400" font-size="140" text-anchor="middle"></text></svg></div>
@@ -439,7 +439,7 @@ const DOMAINS=[
  ["math","Engineering & Mathematics",335,G('<path d="M5 42 24 6l19 36zM24 6v36M14 25h20"/><circle cx="24" cy="29" r="9"/>')]];
 const dom=id=>DOMAINS.find(d=>d[0]===id)||["","Domain to be assigned",220];
 const STATUS={completed:"Completed","in-progress":"In progress",planned:"Planned"};
-const certs=D.certificates.map((c,i)=>({...c,no:i+1,image:c.image||`images/certificates/${c.id}.jpg`})).filter(c=>DEV||c.title);
+const certs=D.certificates.map((c,i)=>({...c,no:i+1,image:c.image||`certificates/${c.id}.jpg`})).filter(c=>DEV||c.title);
 const cname=c=>c.title||`Certificate ${pad(c.no)}: add title`;
 const when=d=>{const m=/^(\d{4})(?:-(\d{2}))?/.exec(d||"");return!m?(d||"Date not added"):m[2]?new Date(+m[1],m[2]-1).toLocaleDateString("en-US",{month:"short",year:"numeric"}):m[1]};
 const done=certs.filter(c=>c.status==="completed");
@@ -460,7 +460,7 @@ function gallery(){
  $("count").textContent=`Showing ${shown.length} of ${certs.length}`;
  $("gal").innerHTML=shown.length?shown.map((c,i)=>`<button class="art" style="--d:${dom(c.domain)[2]};animation-delay:${Math.min(i,8)*50}ms" data-c="${esc(c.id)}"><div class="case"></div><div class="plaque"><span class="mono"><span>LA-${String(c.no).padStart(3,"0")}</span><span class="st ${esc(c.status)}">● ${STATUS[c.status]||esc(c.status)}</span></span><b>${esc(cname(c))}</b><p>${esc(c.issuer||"Issuer not added")} · ${esc(when(c.date))}</p><p>${esc(dom(c.domain)[1])}${c.credentialId?" · ID "+esc(c.credentialId):""}</p></div></button>`).join("")
  :`<div class="empty"><p>${certs.length?"No artifacts match this view.":"The archive is being prepared."}</p>${certs.length?'<button class="chip" id="reset">Clear filters</button>':""}</div>`;
- $$(".art").forEach((a,i)=>{const box=a.firstChild;fill(box,shown[i].image,cname(shown[i]));
+      $$(".art").forEach((a,i)=>{const box=a.firstChild;fill(box,shown[i].image,cname(shown[i]));
   a.onpointermove=e=>{if(e.pointerType!=="mouse"||RM)return;const r=box.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;box.style.setProperty("--ry",(x-.5)*9+"deg");box.style.setProperty("--rx",(.5-y)*9+"deg");box.style.setProperty("--gx",x*100+"%");box.style.setProperty("--gy",y*100+"%")};
   a.onpointerleave=()=>["--rx","--ry"].forEach(p=>box.style.removeProperty(p))});
 }
@@ -518,7 +518,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 /* ---------- MOMENTS: picture rail (صور + فيديو) ---------- */
 (async()=>{
 const stage=$("stage"),STYLE=["black","white","oak"];
-let all=D.highlights.map((h,i)=>({file:"images/highlights/"+h[0],title:h[1],year:h[2],chapter:h[3],note:h[4],frame:STYLE[i%3],mat:i%3!==2,drop:[.02,.12,-.02,.15,.05,.09][i%6],video:isVid(h[0]),no:i+1}));
+let all=D.highlights.map((h,i)=>({file:"highlights/"+h[0],title:h[1],year:h[2],chapter:h[3],note:h[4],frame:STYLE[i%3],mat:i%3!==2,drop:[.02,.12,-.02,.15,.05,.09][i%6],video:isVid(h[0]),no:i+1}));
 if(!DEV){const r=await Promise.all(all.map(x=>probe(x.file)));all=all.filter((_,i)=>r[i])}
 const photos=all.filter(x=>!x.video).length,vids=all.length-photos;
 $("nums").innerHTML=[[done.length,"Completed certificates"],[exps.length,"Experiences"],[projs.length,"Projects"],[all.length,"Captured moments"]].map(n=>`<div><b data-n="${n[0]}">0</b>${n[1]}</div>`).join("");io.observe($("nums"));
@@ -579,7 +579,7 @@ function step(now){
  if(busy)raf=requestAnimationFrame(step);else{raf=0;last=0}
 }
 function kick(){if(RM){S.forEach(s=>{s.x=s.tx;s.e=s.te;s.s=0;paint(s)});return}if(!raf)raf=requestAnimationFrame(step)}
-function caption(){const x=items[active];$("cap").innerHTML=x?`<b>${esc(name(x))}</b><span>${esc([x.year,x.chapter].filter(Boolean).join(" · "))}${x.year||x.chapter?" · ":""}Click to ${x.video?"play":"view"}</span>`:'<span>Brush along the rail to light a frame, slide it, then lift it to see the back.</span>'}
+     function caption(){const x=items[active];$("cap").innerHTML=x?`<b>${esc(name(x))}</b><span>${esc([x.year,x.chapter].filter(Boolean).join(" · "))}${x.year||x.chapter?" · ":""}Click to ${x.video?"play":"view"}</span>`:'<span>Brush along the rail to light a frame, slide it, then lift it to see the back.</span>'}
 function choose(i){if(i===active)return;const old=active;active=i;targets();caption();if(!RM){[[i,12],[old,6]].forEach(([k,a])=>{if(k===null)return;if(S[k-1])S[k-1].vs+=a;if(S[k+1])S[k+1].vs-=a})}kick()}
 stage.addEventListener("pointerdown",e=>{if(e.button)return;auto=false;const f=e.target.closest(".frame");drag=null;stage._p={id:e.pointerId,x:e.clientX,y:e.clientY,i:f?+f.dataset.i:null,moved:false,wasActive:active,type:e.pointerType}});
 stage.addEventListener("pointermove",e=>{const p=stage._p;
@@ -626,7 +626,7 @@ $("ft").textContent=`© ${new Date().getFullYear()} ${D.first} ${D.last}`;
 
 /* ---------- LIQUID GLASS TAB BAR ---------- */
 const I=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
-const TABS=[["home","Home",I('<path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/>')],["about","About",I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.600-6 8-6s8 2 8 6"/>')],["experience","Work",I('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>')],["certs","Certs",I('<circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22l5-3 5 3-1.500-8"/>')],["projects","Projects",I('<path d="M3 6h6l2 2h10v11H3z"/>')],["moments","Moments",I('<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.600"/><path d="M4 18l5-5 4 4 3-3 5 5"/>')],["contact","Contact",I('<path d="M3 6h18v12H3zM3 7l9 7 9-7"/>')]];
+const TABS=[["home","Home",I('<path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/>')],["about","About",I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3-6 8-6s8 2 8 6"/>')],["experience","Work",I('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>')],["certs","Certs",I('<circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22l5-3 5 3-1.500-8"/>')],["projects","Projects",I('<path d="M3 6h6l2 2h10v11H3z"/>')],["moments","Moments",I('<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.600"/><path d="M4 18l5-5 4 4 3-3 5 5"/>')],["contact","Contact",I('<path d="M3 6h18v12H3zM3 7l9 7 9-7"/>')]];
 $("tg1").innerHTML=TABS.map((t,i)=>`<a class="tab" href="#${t[0]}" data-i="${i}" draggable="false">${t[2]}<span>${t[1]}</span></a>`).join("");
 $("tg2").innerHTML=TABS.map(t=>`<span class="tab">${t[2]}<span>${t[1]}</span></span>`).join("");
 const bar=$("bar"),lens=$("lens"),blue=$("blue"),tbase=$("tbase");
